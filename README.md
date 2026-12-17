@@ -1,3 +1,9 @@
+--- 
+include: true
+tags: [yeast, drug delivery, napari, nuclei, spots]
+subjects: [Yeast, Segmentation, Tracking, Intensity & Quantification] 
+---
+
 # napari-yeasts-granularity
 
 This Napari plugin extracts various measurements from a time series of fluorescent yeast nuclei to estimate the granularity of each nucleus over time.
